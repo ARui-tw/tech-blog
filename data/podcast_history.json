@@ -2,6 +2,30 @@
   "total": 100,
   "episodes": [
     {
+      "title": "Conan and the Quazys",
+      "podcastTitle": "Conan O’Brien Needs A Friend",
+      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
+      "episodeUuid": "6df88b94-b28e-476c-b793-494ba69eb814",
+      "dateText": "Nov 26, 2026",
+      "durationText": "23 mins"
+    },
+    {
+      "title": "從社宅多元取得，到家庭支持體系，解讀六都市長候選人「生養住育」政見，誰能讓我「安居樂業」？",
+      "podcastTitle": "《The Real Story》By 報導者",
+      "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
+      "episodeUuid": "ecd391be-58d6-486e-8a39-e3603a3fd2dc",
+      "dateText": "Nov 26, 2026",
+      "durationText": "47 mins"
+    },
+    {
+      "title": "台商西進潮落幕後，看見留下來的人如何生活：專訪《迴山》林佑恩、莊淳淨，如何在家庭裂痕裡練習靠近",
+      "podcastTitle": "《The Real Story》By 報導者",
+      "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
+      "episodeUuid": "66ed76e1-14a5-4b89-86f4-1c1e4b333f28",
+      "dateText": "Nov 20, 2026",
+      "durationText": "1h 8m"
+    },
+    {
       "title": "【LNG】2026APR 反正都會變成大便 時間到了就換下一位",
       "podcastTitle": "",
       "podcastUuid": "cf14afc0-7446-013e-dd5d-02e76e4f8b0f",
@@ -216,30 +240,6 @@
       "episodeUuid": "54d724f8-2ab6-46c3-8cb5-06b36e9b308b",
       "dateText": "Jul 6, 2026",
       "durationText": "1h 0m"
-    },
-    {
-      "title": "EP244 | 討好型人格不是善良，是自我價值低 ft. 阿滴",
-      "podcastTitle": "博音",
-      "podcastUuid": "47172340-5a47-013a-d707-0acc26574db2",
-      "episodeUuid": "ad71c448-f10d-4868-8c4e-256628b10434",
-      "dateText": "Sep 28, 2026",
-      "durationText": "1h 6m"
-    },
-    {
-      "title": "今天來敲婉｜馬太鞍洪災一年後，孩子的傷，如何靠部落與專業的力量平復？",
-      "podcastTitle": "《The Real Story》By 報導者",
-      "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
-      "episodeUuid": "aa445f99-189b-4455-aee4-62170266e9d6",
-      "dateText": "Sep 30, 2026",
-      "durationText": "13 mins"
-    },
-    {
-      "title": "Matthew McConaughey & Woody Harrelson",
-      "podcastTitle": "Conan O’Brien Needs A Friend",
-      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
-      "episodeUuid": "536c7e2e-a6d9-4e28-9adb-8ab2816cac5b",
-      "dateText": "Sep 28, 2026",
-      "durationText": "1h 4m"
     }
   ]
 }
