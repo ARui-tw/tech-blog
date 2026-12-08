@@ -2,6 +2,14 @@
   "total": 100,
   "episodes": [
     {
+      "title": "Breaking Down the James Bond News with the Chill Chums",
+      "podcastTitle": "Conan O’Brien Needs A Friend",
+      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
+      "episodeUuid": "e3b515e2-1225-4ec2-9e1f-d022247ad956",
+      "dateText": "Dec 3, 2026",
+      "durationText": "29 mins"
+    },
+    {
       "title": "S2EP5 植牙孤兒是怎麼出現的？從雅德思事件聊牙醫圈的商業化",
       "podcastTitle": "牙科長頸鹿 | 只說真心話",
       "podcastUuid": "6b5df330-012b-013f-3a10-0affff3fa343",
@@ -232,14 +240,6 @@
       "episodeUuid": "503a7bdd-4406-4cde-a11c-364727cc8875",
       "dateText": "Oct 6, 2026",
       "durationText": "31 mins"
-    },
-    {
-      "title": "Owen Wilson",
-      "podcastTitle": "Conan O’Brien Needs A Friend",
-      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
-      "episodeUuid": "989a375d-f7e9-4afb-97a5-2bf6ca7b9d66",
-      "dateText": "Oct 5, 2026",
-      "durationText": "1h 3m"
     }
   ]
 }
