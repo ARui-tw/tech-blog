@@ -2,6 +2,14 @@
   "total": 100,
   "episodes": [
     {
+      "title": "EP252｜選擇媒體只是在選自己想聽的話 ft. 許文宜教授",
+      "podcastTitle": "博音",
+      "podcastUuid": "47172340-5a47-013a-d707-0acc26574db2",
+      "episodeUuid": "fbbc0685-1b6b-4c5d-95f8-a880a274bb31",
+      "dateText": "Nov 23, 2026",
+      "durationText": "1h 1m"
+    },
+    {
       "title": "Adam Driver (2026)",
       "podcastTitle": "Conan O’Brien Needs A Friend",
       "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
@@ -232,14 +240,6 @@
       "episodeUuid": "661792f1-b0f0-4353-b3d4-bfede3fa2257",
       "dateText": "Oct 8, 2026",
       "durationText": "34 mins"
-    },
-    {
-      "title": "Conti",
-      "podcastTitle": "Darknet Diaries",
-      "podcastUuid": "170a7610-948e-0135-9d21-5bb073f92b78",
-      "episodeUuid": "7e4ebe91-9346-4b8b-8b35-8562677d1044",
-      "dateText": "Oct 6, 2026",
-      "durationText": "1h 3m"
     }
   ]
 }
