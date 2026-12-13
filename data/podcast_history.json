@@ -2,6 +2,14 @@
   "total": 100,
   "episodes": [
     {
+      "title": "EP136｜付費電子報這門生意還能做嗎？",
+      "podcastTitle": "曼報",
+      "podcastUuid": "db6e9b90-8cf5-0138-ee52-0acc26574db2",
+      "episodeUuid": "c8ad5847-9bed-4e2c-8bd5-981d9064a922",
+      "dateText": "Dec 8, 2026",
+      "durationText": "1h 19m"
+    },
+    {
       "title": "今天來敲婉｜別再讓求救訊號藏鞋底：照顧現場「不敢言」的結構難題，吹哨者制度可能撐起防線？",
       "podcastTitle": "《The Real Story》By 報導者",
       "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
@@ -232,14 +240,6 @@
       "episodeUuid": "7da2520c-6ef1-4740-aac8-6be9ffd3da0a",
       "dateText": "Oct 14, 2026",
       "durationText": "40 mins"
-    },
-    {
-      "title": "EP246｜體質是頭痛關鍵，但你可以不頭痛 ft. 王署君醫師",
-      "podcastTitle": "博音",
-      "podcastUuid": "47172340-5a47-013a-d707-0acc26574db2",
-      "episodeUuid": "2ff33a4f-d053-43cf-875d-3175d0490e11",
-      "dateText": "Oct 12, 2026",
-      "durationText": "54 mins"
     }
   ]
 }
