@@ -2,6 +2,14 @@
   "total": 100,
   "episodes": [
     {
+      "title": "Timothy Olyphant Live from the SiriusXM Garage",
+      "podcastTitle": "Conan O’Brien Needs A Friend",
+      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
+      "episodeUuid": "da90cfe8-c472-4605-8858-2a3f8265e44d",
+      "dateText": "Dec 7, 2026",
+      "durationText": "1h 6m"
+    },
+    {
       "title": "A Very Merry White Elephant with Conan and the Chill Chums",
       "podcastTitle": "Conan O’Brien Needs A Friend",
       "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
@@ -232,14 +240,6 @@
       "episodeUuid": "441600d1-2040-4dca-950b-150e4b92e526",
       "dateText": "Oct 15, 2026",
       "durationText": "26 mins"
-    },
-    {
-      "title": "Kyle MacLachlan",
-      "podcastTitle": "Conan O’Brien Needs A Friend",
-      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
-      "episodeUuid": "1146ac5d-d0a0-4153-ad8f-e9b4e28bd874",
-      "dateText": "Oct 12, 2026",
-      "durationText": "1h 3m"
     }
   ]
 }
