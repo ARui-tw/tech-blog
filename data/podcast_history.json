@@ -2,6 +2,14 @@
   "total": 100,
   "episodes": [
     {
+      "title": "EP254 | 我們該怎麼理解14歲少年犯？ ft. 戴伸峰教授、黃瑽寧醫師",
+      "podcastTitle": "博音",
+      "podcastUuid": "47172340-5a47-013a-d707-0acc26574db2",
+      "episodeUuid": "a1841b90-77fc-457a-bd17-f833a39417c7",
+      "dateText": "Dec 7, 2026",
+      "durationText": "1h 18m"
+    },
+    {
       "title": "Timothy Olyphant Live from the SiriusXM Garage",
       "podcastTitle": "Conan O’Brien Needs A Friend",
       "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
@@ -232,14 +240,6 @@
       "episodeUuid": "509e0dd0-a7d5-44c0-bd7b-6cdfb70ff015",
       "dateText": "Oct 8, 2026",
       "durationText": "36 mins"
-    },
-    {
-      "title": "Bubble Gum and Cyanide",
-      "podcastTitle": "Conan O’Brien Needs A Friend",
-      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
-      "episodeUuid": "441600d1-2040-4dca-950b-150e4b92e526",
-      "dateText": "Oct 15, 2026",
-      "durationText": "26 mins"
     }
   ]
 }
