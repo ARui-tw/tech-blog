@@ -2,12 +2,28 @@
   "total": 100,
   "episodes": [
     {
+      "title": "想「斷食」是求救訊號？從病患與家屬「善終」渴望，聽見生命末期的醫療兩難與自主權拔河",
+      "podcastTitle": "《The Real Story》By 報導者",
+      "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
+      "episodeUuid": "3809334d-4035-4c93-9cab-814fb52567b0",
+      "dateText": "Dec 16, 2026",
+      "durationText": "58 mins"
+    },
+    {
       "title": "NoirNet 2",
       "podcastTitle": "Darknet Diaries",
       "podcastUuid": "170a7610-948e-0135-9d21-5bb073f92b78",
       "episodeUuid": "da4fa519-2a98-42b0-8553-e7d1a73da788",
       "dateText": "Dec 15, 2026",
       "durationText": "37 mins"
+    },
+    {
+      "title": "今天來敲婉｜「為何總是我們被傷害？」紐約地鐵的中國移民梁傑財之死，包夾複雜的治安焦慮與美中政治角力操作？",
+      "podcastTitle": "《The Real Story》By 報導者",
+      "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
+      "episodeUuid": "b9062b8d-ea58-4a4c-8c4f-28df4bb6e2bd",
+      "dateText": "Dec 18, 2026",
+      "durationText": "15 mins"
     },
     {
       "title": "EP255 | 現代的婚姻制度，真的適合人類嗎？ ft. 賴芳玉律師、陳保仁醫師",
@@ -224,22 +240,6 @@
       "episodeUuid": "0ef923f7-81c8-4dc7-bfda-1f24279c0cb5",
       "dateText": "Oct 22, 2026",
       "durationText": "1h 13m"
-    },
-    {
-      "title": "今天來敲婉｜南鐵駛進地下，城市迎來新生：告別百年鐵路的最後一夜，拆遷戶的傷痕為何不該被遺忘？",
-      "podcastTitle": "《The Real Story》By 報導者",
-      "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
-      "episodeUuid": "059b6a50-84db-42f5-b915-7befc374c805",
-      "dateText": "Oct 23, 2026",
-      "durationText": "14 mins"
-    },
-    {
-      "title": "Ricky",
-      "podcastTitle": "Darknet Diaries",
-      "podcastUuid": "170a7610-948e-0135-9d21-5bb073f92b78",
-      "episodeUuid": "33097d3f-b173-4d91-b6c2-85ff95f36d4d",
-      "dateText": "Oct 20, 2026",
-      "durationText": "1h 23m"
     }
   ]
 }
