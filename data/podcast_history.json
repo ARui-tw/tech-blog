@@ -2,6 +2,14 @@
   "total": 100,
   "episodes": [
     {
+      "title": "EP257｜注意力經濟是怎麼傷害了所有人 ft. 高淑芬醫師、阿滴",
+      "podcastTitle": "博音",
+      "podcastUuid": "47172340-5a47-013a-d707-0acc26574db2",
+      "episodeUuid": "aec9c4bc-36e2-460a-9f3b-c8b76c986d5b",
+      "dateText": "Dec 28, 2026",
+      "durationText": "1h 20m"
+    },
+    {
       "title": "妥協求和的鎮長、武裝抵抗的青年，最後都成了難民⋯⋯緬甸小鎮《和平陷落》後，台灣記者的省思",
       "podcastTitle": "《The Real Story》By 報導者",
       "podcastUuid": "41fe0530-b94b-0138-e6e4-0acc26574db2",
@@ -232,14 +240,6 @@
       "episodeUuid": "b41bec50-736c-4245-9093-64ff57a76007",
       "dateText": "Oct 29, 2026",
       "durationText": "17 mins"
-    },
-    {
-      "title": "Martin Short (2026)",
-      "podcastTitle": "Conan O’Brien Needs A Friend",
-      "podcastUuid": "7c388990-aa35-0136-7b93-27f978dac4db",
-      "episodeUuid": "bb00c0e8-8430-4406-94f7-1a9c6fc72824",
-      "dateText": "Oct 19, 2026",
-      "durationText": "1h 1m"
     }
   ]
 }
